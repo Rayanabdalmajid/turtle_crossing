@@ -21,6 +21,7 @@ The cars are made with the `turtle` module, and each one gets a random color and
 
 ## How to run
 
-Download or clone this repository and run `main.py`. No extra installation is needed, since `turtle` and `random` come with Python.
+Download or clone this repository and run `main.py`.
+
 https://github.com/user-attachments/assets/b3d8ef3c-7178-4d99-ac88-b1e22d7ca7d6
 
