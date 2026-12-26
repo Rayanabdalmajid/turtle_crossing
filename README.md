@@ -8,6 +8,7 @@ A Python game where you guide a turtle across a busy street without getting hit 
 - Dodge the cars. If one hits the turtle, the game is over.
 - If the turtle reaches the other side, you move up a level.
 - With each new level, the cars get faster.
+- - A scoreboard keeps track of your current level.
 
 ## How it works
 
