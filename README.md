@@ -4,8 +4,8 @@ A Python game where you guide a turtle across a busy street without getting hit 
 
 ## How to play
 
-- Move the turtle across the street, dodging the cars.
-- If a car hits the turtle, the game is over.
+- Press the **Up arrow** to move the turtle forward across the street.
+- Dodge the cars. If one hits the turtle, the game is over.
 - If the turtle reaches the other side, you move up a level.
 - With each new level, the cars get faster.
 
